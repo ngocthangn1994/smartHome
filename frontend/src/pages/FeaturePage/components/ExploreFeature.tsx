@@ -63,21 +63,24 @@ function ExploreFeature() {
         <div className="flex flex-col items-center justify-center text-center">
           <div className="flex items-center gap-2">
             <GiNeedleDrill />
-            <p className="text-2xl font-bold">Everything You Need</p>
+            <p className="text-2xl font-bold">
+              Everything you need for a smarter home
+            </p>
           </div>
           <p>
             Explore the features that make NguyenShield the perfect smart home
             solution
           </p>
         </div>
-        <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-10 text-center px-2 md:px-10">
+        <div className="grid grid-cols-2 md:grid-cols-3 2xl:grid-cols-6 gap-10 px-2 md:px-10">
           {featuresList.map((item) => (
-            <div className="flex flex-col items-center border border-slate-200 shadow-sm p-5 rounded-xl">
-              {item.icon}
-              <p className="font-bold">{item.name}</p>
-              <p className="text-center text-[0.8rem] sm:text-xs">
-                {item.description}
-              </p>
+            <div className="flex items-center gap-5 p-5 border-r-5 rounded-4xl border-blue-200 hover:border-blue-300 rounded-2xl shadow-sm hover:shadow-lg">
+              <div className="shrink-0"> {item.icon}</div>
+
+              <div className="flex flex-col text-left">
+                <p className="font-bold">{item.name}</p>
+                <p className="text-sm sm:text-xs">{item.description}</p>
+              </div>
             </div>
           ))}
         </div>
