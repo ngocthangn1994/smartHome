@@ -74,6 +74,10 @@ function HeroSection() {
           <img
             src={smartHomeHomePage}
             alt="Modern smart home"
+            style={{
+              clipPath:
+                "polygon(14% 0, 70% 0%, 100% 0, 100% 96%, 70% 100%, 11% 96%, 0% 70%, 4% 14%)",
+            }}
             className="absolute w-full h-64 md:h-full object-cover object-center"
           />
 

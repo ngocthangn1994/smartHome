@@ -9,8 +9,9 @@ type ButtonProp = {
 
 const Button = ({ icon, children, style, path }: ButtonProp) => {
   const styles = {
-    primary: "px-3 py-2 bg-blue-600 text-white rounded-2xl",
-    secondary: "px-3 py-2 border border-blue-600 text-blue-600 rounded-2xl",
+    primary: "px-3 py-2 bg-blue-600 text-white rounded-2xl hover:bg-blue-700",
+    secondary:
+      "px-3 py-2 border border-blue-600 text-blue-600 hover:border-blue-700 rounded-2xl",
   };
   return (
     <>

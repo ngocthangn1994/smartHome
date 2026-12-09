@@ -7,8 +7,8 @@ import Badge from "../../../components/layout/Badge";
 function FeaturesHeroSection() {
   return (
     <>
-      <section className="md:grid grid-cols-[0.4fr_0.6fr] text-slate-600">
-        <div className="p-5 space-y-5">
+      <section className="grid grid-cols-1 md:grid-cols-[0.9fr_1.1fr] text-slate-600 w-full">
+        <div className="p-10 space-y-3">
           <div className="flex items-center">
             <GiPolarStar className="w-10 h-10 p-2 text-green-600" />
             <p className="font-medium">Features</p>
@@ -37,15 +37,15 @@ function FeaturesHeroSection() {
             </Badge>
           </div>
         </div>
-        <div className="relative overflow-hidden w-full h-120 sm:h-full">
+        <div className="relative w-full h-64 sm:h-80 md:h-full overflow-hidden">
           <img
             src={smartHomeHomePage}
             alt="Modern smart home"
             style={{
               clipPath:
-                "polygon(33% 0, 100% 0, 100% 35%, 100% 83%, 90% 95%, 57% 96%, 26% 90%, 0% 70%, 3% 40%, 11% 12%)",
+                "polygon(14% 0, 70% 0%, 100% 0, 100% 96%, 70% 100%, 11% 96%, 0% 70%, 4% 14%)",
             }}
-            className="absolute w-full h-full object-cover object-center"
+            className="absolute inset-0 w-full h-full object-cover object-center"
           />
 
           <div className="pointer-events-none absolute left-0 top-0 h-full w-1/3 bg-gradient-to-r from-white via-white/60 to-transparent" />

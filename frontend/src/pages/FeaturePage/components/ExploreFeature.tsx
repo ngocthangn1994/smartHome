@@ -72,7 +72,7 @@ function ExploreFeature() {
             solution
           </p>
         </div>
-        <div className="grid grid-cols-2 md:grid-cols-3 2xl:grid-cols-6 gap-10 px-2 md:px-10">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-10 px-2 md:px-10">
           {featuresList.map((item) => (
             <div className="flex items-center gap-5 p-5 border-r-5 rounded-4xl border-blue-200 hover:border-blue-300 rounded-2xl shadow-sm hover:shadow-lg">
               <div className="shrink-0"> {item.icon}</div>
