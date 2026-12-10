@@ -35,11 +35,12 @@ function SecuritySection() {
           <div>
             <p className="text-2xl font-bold">Security You Can Trust</p>
             <p className="text-sm">
-              NguyenShield uses enterprise encryption and smart detection to
-              keep your home and data safe - so you can focus on what matters
+              NguyenShield uses enterprise encryption and smartdetection
+              <br /> to keep your home and data safe- so you can focus on what
+              matters
             </p>
           </div>
-          <div className="space-y-1">
+          <div className="hidden md:block space-y-1">
             {securityList.map((item) => (
               <div className="flex items-center gap-1 sm:gap-3">
                 {item.icon}

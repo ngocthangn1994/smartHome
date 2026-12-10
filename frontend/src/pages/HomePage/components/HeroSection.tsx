@@ -45,8 +45,9 @@ function HeroSection() {
 
           <div className="text-sm sm:mt-5 w-full">
             <p>
-              NguyenShield connects your devices, protects your home, and gives
-              you total control - anytime, anywhere
+              NguyenShield connects your smart devices in one place, helping you
+              protect <br /> your home, stay connected, and enjoy greater
+              control anytime, anywhere.
             </p>
           </div>
           <div className="hidden md:flex items-center gap-5">
@@ -63,7 +64,7 @@ function HeroSection() {
             {featureMenu.map((item) => (
               <div className="flex items-center gap-1">
                 {item.icon}
-                <p className="font-bold text-sm md:text-xl">{item.name}</p>
+                <p className="font-bold text-xs md:text-sm">{item.name}</p>
               </div>
             ))}
           </div>

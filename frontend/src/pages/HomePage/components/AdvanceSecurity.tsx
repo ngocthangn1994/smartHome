@@ -40,7 +40,7 @@ function AdvanceSecurity() {
   ];
   return (
     <>
-      <section className="mt-10 text-slate-600 space-y-5">
+      <section className="mt-10 text-slate-600 space-y-5 px-10">
         <div className="text-center">
           <p className="text-4xl font-bold">
             Advanced Security for Your Peace of Mind
@@ -55,11 +55,11 @@ function AdvanceSecurity() {
           <div>
             <img
               src={smartHomeAdvanceSecurity}
-              className="rounded-r-4xl object-cover"
+              className="rounded-4xl object-cover hover:shadow-xl"
             />
           </div>
           <div>
-            <HiArrowCircleRight className="hidden sm:block w-20 h-20 sm:w-40 sm:h-40 text-slate-700" />
+            <HiArrowCircleRight className="hidden sm:block w-20 h-20 sm:w-40 sm:h-40 text-slate-700 hover:text-green-600" />
           </div>
           <div className="flex items-center">
             <div className="grid grid-cols-1 sm:grid-cols-2 text-center gap-5">

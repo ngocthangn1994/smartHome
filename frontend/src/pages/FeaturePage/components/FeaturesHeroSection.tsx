@@ -15,8 +15,8 @@ function FeaturesHeroSection() {
           </div>
           <div className="text-6xl w-full md:text-7xl font-bold">
             <p>
-              Smarter living. <br />
-              <span className="text-blue-600">Safer home.</span>
+              Feel secure. <br />
+              <span className="text-blue-600">Live smarter.</span>
             </p>
           </div>
           <div className="mt-3">

@@ -6,7 +6,7 @@ import { FaEarthAfrica } from "react-icons/fa6";
 function Footer() {
   return (
     <>
-      <section className="mt-10 text-slate-600 px-5 py-5 space-y-3">
+      <section className="mt-10 text-slate-600 px-5 py-5 space-y-3 hover:border-t-1 border-blue-100 rounded">
         <div className="flex items-center">
           <NavLink to="/">
             <img className="w-15 h-15" src={smartHomeLogo} />

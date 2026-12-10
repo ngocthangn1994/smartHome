@@ -47,7 +47,7 @@ function FeaturesSection() {
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10 px-5">
           {featuresMenu.map((item) => (
-            <div className="border border-slate-200 flex flex-col items-center text-center p-5 rounded-xl shadow-sm">
+            <div className="flex flex-col items-center text-center p-5 rounded-xl hover:border-b-4 border-blue-300">
               <p>{item.icon}</p>
               <div className="w-full">
                 <p className="font-bold">{item.name}</p>
