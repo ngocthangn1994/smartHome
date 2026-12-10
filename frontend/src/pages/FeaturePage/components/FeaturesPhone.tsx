@@ -1,4 +1,3 @@
-import { TbCircleCheckFilled } from "react-icons/tb";
 import smartHomeDashboard from "../../../assets/landing/smarthome_dashboard.png";
 
 function FeaturesPhone() {

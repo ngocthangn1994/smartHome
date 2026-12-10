@@ -4,8 +4,11 @@ import { BiShieldQuarter } from "react-icons/bi";
 import { TbBellCog } from "react-icons/tb";
 import { FaKey } from "react-icons/fa";
 import { HiArrowCircleRight } from "react-icons/hi";
+import { motion, useReducedMotion } from "motion/react";
 
 function AdvanceSecurity() {
+  const preferReducedMotion = useReducedMotion();
+
   const securityList = [
     {
       icon: (
@@ -63,12 +66,15 @@ function AdvanceSecurity() {
           </div>
           <div className="flex items-center">
             <div className="grid grid-cols-1 sm:grid-cols-2 text-center gap-5">
-              {securityList.map((item) => (
-                <div className="flex flex-col items-center border border-slate-200 p-1 rounded-xl shadow-sm">
+              {securityList.map((item, index) => (
+                <motion.div
+                  key={item.name}
+                  className="flex flex-col items-center border border-slate-200 p-1 rounded-xl shadow-sm"
+                >
                   <p>{item.icon}</p>
                   <p className="font-bold">{item.name}</p>
                   <p>{item.description}</p>
-                </div>
+                </motion.div>
               ))}
             </div>
           </div>
