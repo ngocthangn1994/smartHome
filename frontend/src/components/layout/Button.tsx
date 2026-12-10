@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { NavLink } from "react-router-dom";
+import { motion } from "motion/react";
 type ButtonProp = {
   icon?: ReactNode;
   children: ReactNode;
@@ -16,10 +17,13 @@ const Button = ({ icon, children, style, path }: ButtonProp) => {
   return (
     <>
       <NavLink to={`/${path}`}>
-        <button className={`flex items-center gap-2 ${styles[style]}`}>
+        <motion.button
+          whileTap={{ scale: 0.8 }}
+          className={`flex items-center gap-2 ${styles[style]}`}
+        >
           {icon}
           {children}
-        </button>
+        </motion.button>
       </NavLink>
     </>
   );

@@ -3,6 +3,8 @@ import { NavLink } from "react-router-dom";
 import { RiAccountPinBoxLine, RiAccountCircleLine } from "react-icons/ri";
 import { TiThMenuOutline } from "react-icons/ti";
 import { useState } from "react";
+import { motion } from "motion/react";
+import Button from "../../../components/layout/Button";
 function Header() {
   const currentPage = "text-blue-600 font-bold";
   const menu = [
@@ -43,29 +45,15 @@ function Header() {
             ))}
           </div>
           <div className="hidden xl:flex lg:gap-10">
-            <div>
-              <NavLink to="/auth/login">
-                <div className="flex items-center justify-center gap-1 border border-blue-300 px-3 py-1 rounded-xl hover:shadow-sm hover:border-blue-500">
-                  <div>
-                    <RiAccountCircleLine className="w-10 h-10 p-2 text-blue-600" />
-                  </div>
-                  <div>
-                    <p className="text-blue-600">Log In</p>
-                  </div>
-                </div>
-              </NavLink>
-            </div>
-            <div>
-              <NavLink to="/auth/register">
-                <div className="flex items-center justify-center gap-1 border border-blue-300 bg-blue-600 px-2 py-1 rounded-xl px-3 py-1 hover:shadow-sm hover:bg-blue-700">
-                  <div>
-                    <RiAccountPinBoxLine className="w-10 h-10 p-2 text-white" />
-                  </div>
-                  <div>
-                    <p className="text-white">Create Account</p>
-                  </div>
-                </div>
-              </NavLink>
+            <div className="hidden md:flex items-center gap-5">
+              <Button style="primary" path="auth/login">
+                <RiAccountCircleLine />
+                Log In
+              </Button>
+              <Button style="secondary" path="auth/register">
+                <RiAccountPinBoxLine />
+                Create Account
+              </Button>
             </div>
           </div>
           <button
@@ -105,7 +93,7 @@ function Header() {
                     </span>
                   </NavLink>
                 </button>
-                <button>
+                <motion.button whileTap={{ scale: 0.8 }}>
                   <NavLink to="/auth/register">
                     <span className="flex items-center gap-1 border border-blue-300 bg-blue-600 px-2 py-1 rounded-xl px-3 py-1 hover:shadow-sm hover:bg-blue-700">
                       <RiAccountPinBoxLine className="w-10 h-10 p-2 text-white" />
@@ -113,7 +101,7 @@ function Header() {
                       <p className="text-white">Create Account</p>
                     </span>
                   </NavLink>
-                </button>
+                </motion.button>
               </div>
             </div>
           </div>
