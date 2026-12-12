@@ -6,11 +6,7 @@ import { useNavigate } from "react-router-dom";
 import api from "../../../api/api";
 import SideBarHelper from "../../../components/layout/SideBarHelper";
 import { AiOutlineCloseCircle } from "react-icons/ai";
-import {
-  FaHouseChimneyUser,
-  FaAngleDown,
-  FaSearchengin,
-} from "react-icons/fa6";
+import { FaSearchengin } from "react-icons/fa6";
 function DashboardHeader() {
   const [isMenu, setIsMenu] = useState(false);
   const [isProfile, setIsProfile] = useState(false);
