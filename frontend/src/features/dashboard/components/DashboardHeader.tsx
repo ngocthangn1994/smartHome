@@ -45,21 +45,14 @@ function DashboardHeader() {
           <Logo />
         </div>
         <div className="flex items-center gap-3">
-          <div className="lg:grid grid-cols-2 gap-3 hidden ">
-            <div className="flex gap-3 items-center text-slate-600 border border-slate-200 px-2 py-2 rounded-2xl bg-white">
-              <FaHouseChimneyUser className="w-10 h-10" />
-              <span className="text-sm font-bold ">My Home</span>
-              <FaAngleDown />
-            </div>
-            <div className="flex justify-between border border-slate-200 bg-white px-5 py-2 rounded-2xl">
-              <input
-                className="outline-none text-sm"
-                placeholder="Search devices, rooms..."
-              />
-              <FaSearchengin className="w-10 h-10" />
-            </div>
+          <div className="hidden md:flex justify-between border border-slate-200 bg-white px-5 py-2 rounded-2xl">
+            <input
+              className="outline-none text-sm"
+              placeholder="Search devices, rooms..."
+            />
+            <FaSearchengin className="w-10 h-10" />
           </div>
-          <button>
+          <button className="hidden md:block">
             <FaBell className="w-10 h-10 md:w-12 md:h-12 bg-white px-2 py-2 rounded-full shadow-sm ring-1 ring-indigo-200" />
           </button>
           <button onClick={() => setIsProfile(!isProfile)}>

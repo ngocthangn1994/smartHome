@@ -21,7 +21,7 @@ function Camera({ device }: CameraProp) {
           <div>
             {
               <img
-                className="w-full aspect-video object-cover rounded-xl"
+                className="mx-auto w-full max-h-56 object-contain"
                 src={cameraImage?.img}
               />
             }

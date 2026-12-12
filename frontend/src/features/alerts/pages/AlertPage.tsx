@@ -14,7 +14,6 @@ import SideBarHelper from "../../../components/layout/SideBarHelper";
 function AlertPage() {
   const [devices, setDevices] = useState<IDevice[]>([]);
   const [alerts, setAlerts] = useState<IAlert[]>([]);
-
   const { user } = useAuth();
 
   useEffect(() => {
